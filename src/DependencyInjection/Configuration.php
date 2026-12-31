@@ -16,7 +16,7 @@ class Configuration implements ConfigurationInterface
         $treeBuilder->getRootNode()
             ->children()
                 ->scalarNode('url')->defaultValue(FedClient::DEFAULT_URL)->info('Where the calendar and the page of each past year are.')->end()
-                ->scalarNode('user_agent')->defaultValue('wexample-symfony-remote-fed/1.0')->info('Who asks.')->end()
+                ->scalarNode('user_agent')->defaultValue('generic-research-client')->info('Who asks, as the source reads it.')->end()
             ->end()
             ->append(ClientOptionsConfigHelper::createNode(timeout: 30, retries: 3, retryDelay: 5));
 
