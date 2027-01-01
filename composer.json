@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-fed",
   "description": "The Federal Reserve's calendar as a symfony-remote: the meetings of its monetary policy committee, past and to come, each with the moment its decision is told",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "library",
   "license": "MIT",
   "autoload": {
